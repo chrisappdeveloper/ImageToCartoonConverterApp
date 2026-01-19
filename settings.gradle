@@ -1,0 +1,34 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        //add these code for com.theartofdev.edmodo to build
+        maven { url='https://jitpack.io'}
+        jcenter() {
+            content {
+                includeModule("com.theartofdev.edmodo", "android-image-cropper")
+            }
+        }
+
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        //add these code for com.theartofdev.edmodo to build
+        maven { url='https://jitpack.io'}
+        jcenter() {
+            content {
+                includeModule("com.theartofdev.edmodo", "android-image-cropper")
+            }
+        }
+
+    }
+}
+
+rootProject.name = "VideoToCartoon Converter App"
+include ':app'
+
